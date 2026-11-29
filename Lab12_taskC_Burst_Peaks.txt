@@ -52,3 +52,19 @@ Positive peak: 1.993044E-1 V,
 Negative peak: -2.063164E-1 V,
 Time: 1.720000E-1 s,
 Burst Number: 2
+Positive peak: 1.997979E-1 V,
+Negative peak: -2.122379E-1 V,
+Time: 2.880000E+0 s,
+Burst Number: 1
+Positive peak: 1.999623E-1 V,
+Negative peak: -2.132248E-1 V,
+Time: 1.767900E+1 s,
+Burst Number: 2
+Positive peak: 1.993044E-1 V,
+Negative peak: -2.127314E-1 V,
+Time: 3.268200E+1 s,
+Burst Number: 3
+Positive peak: 1.981530E-1 V,
+Negative peak: -2.132248E-1 V,
+Time: 4.748000E+1 s,
+Burst Number: 4
