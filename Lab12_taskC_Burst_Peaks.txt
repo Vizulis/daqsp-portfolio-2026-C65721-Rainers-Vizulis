@@ -1,0 +1,46 @@
+Positive peak: 3.073370E-3 V,
+Negative peak: -2.071389E-1 VPositive peak: 2.579914E-3 V,
+Negative peak: -2.073034E-1 VPositive peak: 4.060282E-3 V,
+Negative peak: -2.087837E-1 VPositive peak: 2.744399E-3 V,
+Negative peak: -2.081258E-1 VPositive peak: 4.416047E-4 V,
+Negative peak: -2.056585E-1 V
+,
+Burst Number: 1
+Positive peak: 9.350607E-4 V,
+Negative peak: -2.059875E-1 V
+,
+Burst Number: 2
+Positive peak: -5.185135E-5 V,
+Negative peak: -2.066454E-1 V
+,
+Burst Number: 3
+Burst Number: 0
+Positive peak: -2.151987E-1 V,
+Negative peak: 1.000000E+0 V
+,Burst Number: 0
+Positive peak: -2.138828E-1 V,
+Negative peak: 2.000000E+0 V
+,Burst Number: 0
+Positive peak: -2.147052E-1 V,
+Negative peak: 3.000000E+0 V
+,Positive peak: 1.996334E-1 V,
+Negative peak: -2.122379E-1 V,
+Burst Number: 1
+Positive peak: 1.988109E-1 V,
+Negative peak: -2.110865E-1 V,
+Burst Number: 2
+Positive peak: 1.994689E-1 V,
+Negative peak: -2.110865E-1 V,
+Burst Number: 3
+Burst Number: 0
+Positive peak: -2.064809E-1 V,
+Negative peak: 2.010000E-1 V,
+Time: 1.000000E+0 s
+Burst Number: 0
+Positive peak: -2.061520E-1 V,
+Negative peak: 2.000000E-1 V,
+Time: 2.000000E+0 s
+Burst Number: 0
+Positive peak: -2.077968E-1 V,
+Negative peak: 1.990000E-1 V,
+Time: 3.000000E+0 s
